@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="64" viewBox="0 0 220 64" fill="none">
+  <rect width="220" height="64" rx="16" fill="#FFF1E6"/>
+  <circle cx="36" cy="32" r="18" fill="#F97316"/>
+  <text x="68" y="39" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#0F172A">DesiCircle</text>
+</svg>
